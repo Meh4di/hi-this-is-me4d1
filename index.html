@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hi, this is Mehadi</title>
+<style>
+  body { 
+    display:grid; place-items:center; min-height:100vh; margin:0; 
+    background:#0f172a; font-family:system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  }
+  .rainbow-link {
+    --grad: linear-gradient(90deg, #ff6b6b, #f7d154, #3bd1ff, #7b61ff, #ff6b6b);
+    background: var(--grad);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-decoration: none;
+    font-size: clamp(28px, 6vw, 64px);
+    font-weight: 800;
+    animation: slide 8s linear infinite;
+  }
+  .rainbow-link:hover {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+  @keyframes slide {
+    0% { background-position: 0% 0; }
+    100% { background-position: 300% 0; }
+  }
+</style>
+</head>
+<body>
+  <a class="rainbow-link" href="https://example.com" target="_blank" rel="noopener">Hi, this is Mehadi</a>
+</body>
+</html>
